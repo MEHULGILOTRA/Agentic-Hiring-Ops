@@ -1,0 +1,17 @@
+.venv/
+
+data/
+
+app/__pycache__/
+__pycache__/
+
+.env
+
+*.log
+
+*.md
+
+# Shell scripts
+
+*.json
+
